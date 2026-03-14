@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sources_1/new/Controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sim_1/new/sim_Controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_Controller

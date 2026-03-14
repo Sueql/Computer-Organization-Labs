@@ -1,0 +1,11 @@
+0.6
+2017.4
+Dec 15 2017
+21:07:18
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.sim/sim_1/behav/xsim/glbl.v,1513215259,verilog,,,,glbl,,,,,,,,
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sim_1/new/sim_ALUDec.v,1700899499,verilog,,,,sim_ALUDec,,,,,,,,
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sim_1/new/sim_Controller.v,1700899850,verilog,,,,sim_Controller,,,,,,,,
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sim_1/new/sim_MainDec.v,1700898504,verilog,,,,sim_MainDec,,,,,,,,
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sources_1/new/ALUDec.v,1700192285,verilog,,D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sources_1/new/Controller.v,,ALUDec,,,,,,,,
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sources_1/new/Controller.v,1700192750,verilog,,D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sources_1/new/MainDec.v,,Controller,,,,,,,,
+D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sources_1/new/MainDec.v,1700192049,verilog,,D:/School/Homework/Junior 1/Computer Organization/number5/project_5/project_5.srcs/sim_1/new/sim_Controller.v,,MainDec,,,,,,,,

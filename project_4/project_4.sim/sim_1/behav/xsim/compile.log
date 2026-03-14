@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Computer Organization/number4/project_4/project_4.srcs/sources_1/new/Decoder24.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Decoder24
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Computer Organization/number4/project_4/project_4.srcs/sources_1/new/RAM_1Kx16_inout.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RAM_1Kx16_inout
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Computer Organization/number4/project_4/project_4.srcs/sources_1/new/RAM_4Kx32_inout.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module RAM_4Kx32_inout
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Computer Organization/number4/project_4/project_4.srcs/sim_1/new/sim_RAM_4Kx32_inout.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_RAM_4Kx32_inout

@@ -1,0 +1,1 @@
+-wto "fd96d71cfcf847389ed76d79ebea88cc" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "sim_multi_input_gate_behav" "xil_defaultlib.sim_multi_input_gate" "xil_defaultlib.glbl" -log "elaborate.log" 

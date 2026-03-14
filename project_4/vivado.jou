@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Mon Nov 13 21:46:22 2023
+# Process ID: 5876
+# Current directory: D:/Computer Organization/number4/project_4
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2264 D:\Computer Organization\number4\project_4\project_4.xpr
+# Log file: D:/Computer Organization/number4/project_4/vivado.log
+# Journal file: D:/Computer Organization/number4/project_4\vivado.jou
+#-----------------------------------------------------------
+ststart_guopopen_project {D:/Computer Organization/number4/project_4/project_4.xprupdate_compile_order -fileset sources_1
+1

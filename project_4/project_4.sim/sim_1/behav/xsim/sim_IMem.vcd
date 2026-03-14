@@ -1,0 +1,41 @@
+$date
+   Fri Nov 17 09:48:59 2023
+$end
+$version
+  2017.4
+$end
+$timescale
+  1ps
+$end
+$scope module sim_IMem $end
+$var reg 6 ! A [5:0] $end
+$var wire 16 " RD [15:0] $end
+$scope module imem_inst $end
+$var wire 6 # A [5:0] $end
+$var wire 16 " RD [15:0] $end
+$var parameter 32 $ IMEM_SIZE [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+bx "
+b0 #
+b10000 $
+$end
+#10000
+b1 !
+b1 #
+#20000
+b10 !
+b10 #
+#30000
+b11 !
+b11 #
+#40000
+b100 !
+b100 #
+#50000
+b101 !
+b101 #

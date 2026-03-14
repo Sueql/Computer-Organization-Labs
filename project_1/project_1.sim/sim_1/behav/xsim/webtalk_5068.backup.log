@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Webtalk v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sun Oct 22 12:45:39 2023
+# Process ID: 5068
+# Current directory: D:/Computer Organization/number1/project_1/project_1.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source D:/Computer Organization/number1/project_1/project_1.sim/sim_1/behav/xsim/xsim.dir/sim_Decoder38_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: D:/Computer Organization/number1/project_1/project_1.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: D:/Computer Organization/number1/project_1/project_1.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source D:/Computer -notrace
+couldn't read file "D:/Computer": no such file or directory
+INFO: [Common 17-206] Exiting Webtalk at Sun Oct 22 12:45:39 2023...

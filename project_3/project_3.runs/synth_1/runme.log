@@ -1,0 +1,411 @@
+
+*** Running vivado
+    with args -log ALU_8.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source ALU_8.tcl
+
+
+****** Vivado v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source ALU_8.tcl -notrace
+Command: synth_design -top ALU_8 -part xc7a35tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 20248 
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 330.984 ; gain = 101.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'ALU_8' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ALU_8.v:21]
+	Parameter SIZE bound to: 32 - type: integer 
+	Parameter ALU_AND bound to: 4'b0000 
+	Parameter ALU_OR bound to: 4'b0001 
+	Parameter ALU_XOR bound to: 4'b0010 
+	Parameter ALU_NOR bound to: 4'b0011 
+	Parameter ALU_ADD bound to: 4'b0100 
+	Parameter ALU_SUB bound to: 4'b0101 
+	Parameter ALU_SLT bound to: 4'b0110 
+	Parameter ALU_SLL bound to: 4'b0111 
+INFO: [Synth 8-638] synthesizing module 'Decoder38' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/Decoder38.v:21]
+INFO: [Synth 8-256] done synthesizing module 'Decoder38' (1#1) [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/Decoder38.v:21]
+INFO: [Synth 8-638] synthesizing module 'ADD' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ADD.v:21]
+	Parameter N bound to: 32 - type: integer 
+WARNING: [Synth 8-567] referenced signal 'F' should be on the sensitivity list [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ADD.v:28]
+INFO: [Synth 8-256] done synthesizing module 'ADD' (2#1) [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ADD.v:21]
+INFO: [Synth 8-638] synthesizing module 'SUB' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SUB.v:21]
+	Parameter N bound to: 32 - type: integer 
+WARNING: [Synth 8-567] referenced signal 'F' should be on the sensitivity list [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SUB.v:28]
+INFO: [Synth 8-256] done synthesizing module 'SUB' (3#1) [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SUB.v:21]
+INFO: [Synth 8-638] synthesizing module 'SLT' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLT.v:21]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'SLT' (4#1) [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLT.v:21]
+INFO: [Synth 8-638] synthesizing module 'SLL' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLL.v:21]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'SLL' (5#1) [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLL.v:21]
+INFO: [Synth 8-256] done synthesizing module 'ALU_8' (6#1) [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ALU_8.v:21]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 383.355 ; gain = 153.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:13 . Memory (MB): peak = 383.355 ; gain = 153.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcsg324-1
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tcsg324-1
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:13 . Memory (MB): peak = 383.355 ; gain = 153.371
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-327] inferring latch for variable 'F_reg' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLT.v:29]
+WARNING: [Synth 8-327] inferring latch for variable 'F_reg' [D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ALU_8.v:44]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:13 . Memory (MB): peak = 383.355 ; gain = 153.371
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   4 Input     32 Bit        Muxes := 1     
+	   9 Input      8 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module ALU_8 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 1     
+	   2 Input     32 Bit        Muxes := 1     
+Module Decoder38 
+Detailed RTL Component Info : 
++---Muxes : 
+	   9 Input      8 Bit        Muxes := 1     
+Module ADD 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+Module SUB 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     32 Bit       Adders := 1     
+Module SLT 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5544] ROM "decoder38_1/" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_129' (LD) to 'F_reg__0i_128'
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_128' (LD) to 'F_reg__0i_127'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[1] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_127' (LD) to 'F_reg__0i_126'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[2] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_126' (LD) to 'F_reg__0i_125'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[3] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_125' (LD) to 'F_reg__0i_124'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[4] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_124' (LD) to 'F_reg__0i_123'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[5] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_123' (LD) to 'F_reg__0i_122'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[6] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_122' (LD) to 'F_reg__0i_121'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[7] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_121' (LD) to 'F_reg__0i_120'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[8] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_120' (LD) to 'F_reg__0i_119'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[9] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_119' (LD) to 'F_reg__0i_118'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[10] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_118' (LD) to 'F_reg__0i_117'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[11] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_117' (LD) to 'F_reg__0i_116'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[12] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_116' (LD) to 'F_reg__0i_115'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[13] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_115' (LD) to 'F_reg__0i_114'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[14] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_114' (LD) to 'F_reg__0i_113'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[15] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_113' (LD) to 'F_reg__0i_112'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[16] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_112' (LD) to 'F_reg__0i_111'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[17] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_111' (LD) to 'F_reg__0i_110'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[18] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_110' (LD) to 'F_reg__0i_109'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[19] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_109' (LD) to 'F_reg__0i_108'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[20] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_108' (LD) to 'F_reg__0i_107'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[21] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_107' (LD) to 'F_reg__0i_106'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[22] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_106' (LD) to 'F_reg__0i_105'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[23] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_105' (LD) to 'F_reg__0i_104'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[24] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_104' (LD) to 'F_reg__0i_103'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[25] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_103' (LD) to 'F_reg__0i_102'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[26] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_102' (LD) to 'F_reg__0i_101'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[27] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_101' (LD) to 'F_reg__0i_100'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[28] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_100' (LD) to 'F_reg__0i_99'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[29] )
+INFO: [Synth 8-3886] merging instance 'F_reg__0i_99' (LD) to 'F_reg__0i_98'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[30] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\slt_1/F_reg[31] )
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[31]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[30]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[29]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[28]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[27]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[26]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[25]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[24]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[23]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[22]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[21]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[20]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[19]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[18]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[17]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[16]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[15]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[14]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[13]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[12]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[11]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[10]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[9]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[8]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[7]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[6]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[5]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[4]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[3]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[2]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[1]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (slt_1/F_reg[0]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg__0i_98) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[31]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[30]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[29]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[28]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[27]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[26]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[25]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[24]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[23]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[22]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[21]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[20]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[19]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[18]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[17]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[16]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[15]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[14]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[13]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[12]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[11]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[10]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[9]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[8]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[7]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[6]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[5]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[4]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[3]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[2]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[1]) is unused and will be removed from module ALU_8.
+WARNING: [Synth 8-3332] Sequential element (F_reg[0]) is unused and will be removed from module ALU_8.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:22 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:22 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:22 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    20|
+|2     |LUT1   |     1|
+|3     |LUT2   |   162|
+|4     |LUT3   |    12|
+|5     |LUT4   |   108|
+|6     |LUT5   |    20|
+|7     |LUT6   |    98|
+|8     |IBUF   |    68|
+|9     |OBUF   |    32|
+|10    |OBUFT  |     1|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |   522|
+|2     |  slt_1  |SLT    |    40|
+|3     |  sub_1  |SUB    |   167|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 69 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:24 . Memory (MB): peak = 551.258 ; gain = 321.273
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 88 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+84 Infos, 69 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:31 . Memory (MB): peak = 630.980 ; gain = 404.938
+INFO: [Common 17-1381] The checkpoint 'D:/Computer Organization/number3/project_3/project_3.runs/synth_1/ALU_8.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file ALU_8_utilization_synth.rpt -pb ALU_8_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.042 . Memory (MB): peak = 630.980 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 31 15:37:37 2023...

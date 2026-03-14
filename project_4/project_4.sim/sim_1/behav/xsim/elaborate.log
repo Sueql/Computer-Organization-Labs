@@ -1,0 +1,9 @@
+Vivado Simulator 2017.4
+Copyright 1986-1999, 2001-2016 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2017.4/bin/unwrapped/win64.o/xelab.exe -wto 0c61ca5cab374e09af8a02cb868067a4 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot sim_RAM_4Kx32_inout_behav xil_defaultlib.sim_RAM_4Kx32_inout xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-278] actual bit length 12 differs from formal bit length 32 for port Data [D:/Computer Organization/number4/project_4/project_4.srcs/sim_1/new/sim_RAM_4Kx32_inout.v:26]
+ERROR: [VRFC 10-529] concurrent assignment to a non-net Addr is not permitted [D:/Computer Organization/number4/project_4/project_4.srcs/sim_1/new/sim_RAM_4Kx32_inout.v:26]
+ERROR: [VRFC 10-1146] non-net variable cannot be connected to inout port Data [D:/Computer Organization/number4/project_4/project_4.srcs/sim_1/new/sim_RAM_4Kx32_inout.v:26]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.

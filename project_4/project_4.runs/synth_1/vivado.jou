@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Fri Nov 17 09:37:49 2023
+# Process ID: 19672
+# Current directory: D:/Computer Organization/number4/project_4/project_4.runs/synth_1
+# Command line: vivado.exe -log RegFile.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source RegFile.tcl
+# Log file: D:/Computer Organization/number4/project_4/project_4.runs/synth_1/RegFile.vds
+# Journal file: D:/Computer Organization/number4/project_4/project_4.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source RegFile.tcl -notrace

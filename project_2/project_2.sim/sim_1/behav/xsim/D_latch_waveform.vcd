@@ -1,0 +1,76 @@
+$date
+   Sat Oct 28 18:10:18 2023
+$end
+$version
+  2017.4
+$end
+$timescale
+  1ps
+$end
+$scope module sim_D_latch $end
+$var reg 1 ! D $end
+$var reg 1 " EN $end
+$var reg 1 # RST $end
+$var wire 1 $ Q $end
+$var wire 1 % QN $end
+$scope module D1 $end
+$var reg 1 & Q $end
+$var reg 1 ' QN $end
+$var wire 1 ( D $end
+$var wire 1 ) EN $end
+$var wire 1 * RST $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+1"
+0#
+0$
+1%
+0&
+1'
+0(
+1)
+0*
+$end
+#10000
+1!
+1$
+0%
+1&
+0'
+1(
+#20000
+0!
+0$
+1%
+0&
+1'
+0(
+#30000
+1#
+0&
+1'
+1*
+#50000
+0#
+0&
+1'
+0*
+#60000
+0"
+0)
+#70000
+1!
+1(
+#80000
+1"
+1$
+0%
+1&
+0'
+1)
+#90000
+0!

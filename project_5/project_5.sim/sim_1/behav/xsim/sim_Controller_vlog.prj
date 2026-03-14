@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../project_5.srcs/sources_1/new/ALUDec.v" \
+"../../../../project_5.srcs/sources_1/new/Controller.v" \
+"../../../../project_5.srcs/sources_1/new/MainDec.v" \
+"../../../../project_5.srcs/sim_1/new/sim_Controller.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,12 @@
+0.6
+2017.4
+Dec 15 2017
+21:07:18
+D:/Computer Organization/number3/project_3/project_3.sim/sim_1/behav/xsim/glbl.v,1513215259,verilog,,,,glbl,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sim_1/new/sim_ALU_8.v,1698734472,verilog,,,,sim_ALU_8,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ADD.v,1698565930,verilog,,D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ALU_8.v,,ADD,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/ALU_8.v,1698564072,verilog,,D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/Decoder38.v,,ALU_8,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/Decoder38.v,1698568552,verilog,,D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLL.v,,Decoder38,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLL.v,1698565042,verilog,,D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLT.v,,SLL,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SLT.v,1698565574,verilog,,D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SUB.v,,SLT,,,,,,,,
+D:/Computer Organization/number3/project_3/project_3.srcs/sources_1/new/SUB.v,1698565298,verilog,,D:/Computer Organization/number3/project_3/project_3.srcs/sim_1/new/sim_ALU_8.v,,SUB,,,,,,,,

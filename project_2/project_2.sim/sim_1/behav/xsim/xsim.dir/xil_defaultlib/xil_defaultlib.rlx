@@ -1,0 +1,19 @@
+0.6
+2017.4
+Dec 15 2017
+21:07:18
+D:/Computer Organization/number2/project_2/project_2.sim/sim_1/behav/xsim/glbl.v,1513215259,verilog,,,,glbl,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_D_ff.v,1698489311,verilog,,,,sim_D_ff,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_D_latch.v,1698487808,verilog,,,,sim_D_latch,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_FSM_case.v,1698502379,verilog,,,,sim_FSM_case,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_FSM_cf.v,1698503086,verilog,,,,sim_FSM_cf,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_register.v,1698496774,verilog,,,,sim_register,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_shift_register.v,1698497558,verilog,,,,sim_shift_register,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/D_ff.v,1697954385,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_D_ff.v,,D_ff,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/D_latch.v,1697954105,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_D_latch.v,,D_latch,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/FSM_case.v,1697955572,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_FSM_case.v,,FSM_case,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/FSM_cf.v,1697955891,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_FSM_cf.v,,FSM_cf,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/counter37.v,1698498464,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/sim_counter37.v,,counter37,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/register.v,1698496400,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_register.v,,register,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/shift_register.v,1698497263,verilog,,D:/Computer Organization/number2/project_2/project_2.srcs/sim_1/new/sim_shift_register.v,,shift_register,,,,,,,,
+D:/Computer Organization/number2/project_2/project_2.srcs/sources_1/new/sim_counter37.v,1698501450,verilog,,,,sim_counter37,,,,,,,,

@@ -1,0 +1,1 @@
+-wto "a1b766e7342148498e25edba961f2811" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "sim_MainDec_behav" "xil_defaultlib.sim_MainDec" "xil_defaultlib.glbl" -log "elaborate.log" 

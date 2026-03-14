@@ -1,0 +1,15 @@
+0.6
+2017.4
+Dec 15 2017
+21:07:18
+D:/Computer Organization/number1/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1513215259,verilog,,,,glbl,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sim_1/new/sim_Decoder38.v,1697949690,verilog,,,,sim_Decoder38,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sim_1/new/sim_encoder83.v,1697963053,verilog,,,,sim_encoder83,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sim_1/new/sim_multi_input_gate.v,1697961325,verilog,,,,sim_multi_input_gate,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/Decoder38.v,1697967317,verilog,,D:/Computer Organization/number1/project_1/project_1.srcs/sim_1/new/sim_Decoder38.v,,Decoder38,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/encoder83.v,1697964392,verilog,,,,encoder83,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/encoder83_assign.v,1697964854,verilog,,D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/encoder83_case.v,,encoder83_assign,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/encoder83_case.v,1697964741,verilog,,D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/pre_encoder83_case.v,,encoder83_case,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/multi_input_gate.v,1697959013,verilog,,D:/Computer Organization/number1/project_1/project_1.srcs/sim_1/new/sim_multi_input_gate.v,,multi_input_gate,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/pre_encoder83_case.v,1697962970,verilog,,D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/pre_encoder83_if.v,,pre_encoder83_case,,,,,,,,
+D:/Computer Organization/number1/project_1/project_1.srcs/sources_1/new/pre_encoder83_if.v,1697354064,verilog,,D:/Computer Organization/number1/project_1/project_1.srcs/sim_1/new/sim_encoder83.v,,pre_encoder83_if,,,,,,,,
